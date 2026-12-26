@@ -1,4 +1,4 @@
-# 🎬 Movix — Movie & TV Discovery Platform
+# Movix — Movie & TV Discovery Platform
 
 Movix is a full-stack web app for discovering trending **movies and TV shows**.
 Browse popular titles, search for anything, create an account, and save your
@@ -10,7 +10,7 @@ on the backend, and it pulls movie data from the free
 
 ---
 
-## 📸 Screenshots
+## Screenshots
 
 ### Home
 ![Movix home page](screenshots/home.png)
@@ -23,18 +23,18 @@ on the backend, and it pulls movie data from the free
 
 ---
 
-## ✨ Features
+## Features
 
-- 🔥 Browse trending **movies** and **TV series**
-- 🔎 Live search by title
-- 👤 User accounts — **sign up / log in** (JWT authentication)
-- 🔖 **Per-user bookmarks** — save titles to watch later
-- 🔒 Protected routes — bookmarks are only visible when logged in
-- 📱 Responsive, cinematic dark UI
+- Browse trending **movies** and **TV series**
+- Live search by title
+- User accounts — **sign up / log in** (JWT authentication)
+- **Per-user bookmarks** — save titles to watch later
+- Protected routes — bookmarks are only visible when logged in
+- Responsive, cinematic dark UI
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Layer        | Technology                                        |
 | ------------ | ------------------------------------------------- |
@@ -46,7 +46,7 @@ on the backend, and it pulls movie data from the free
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 movix/
@@ -68,7 +68,7 @@ movix/
 
 ---
 
-## ✅ Prerequisites
+## Prerequisites
 
 Make sure you have these installed before starting:
 
@@ -81,7 +81,7 @@ Make sure you have these installed before starting:
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### 1. Clone the repository
 
@@ -107,7 +107,7 @@ JWT_SECRET=any_long_random_secret_string
 PORT=5000
 ```
 
-> 💡 **JWT_SECRET** can be any random string — it just needs to be present
+> **JWT_SECRET** can be any random string — it just needs to be present
 > and kept private. The app will not be able to log users in if it is empty.
 
 Start the backend server:
@@ -154,7 +154,7 @@ The app will open at **http://localhost:5173**.
 
 ---
 
-## 🧠 How It Works (Quick Overview)
+## How It Works (Quick Overview)
 
 1. The **backend** talks to the TMDB API, reshapes the data, and exposes its
    own simple endpoints (with a short in-memory cache to reduce API calls).
@@ -165,7 +165,7 @@ The app will open at **http://localhost:5173**.
 
 ---
 
-## 🩹 Troubleshooting
+## Troubleshooting
 
 - **"Signup failed" / can't log in** → make sure `JWT_SECRET` in `backend/.env`
   is **not empty**, then restart the backend.
@@ -176,7 +176,7 @@ The app will open at **http://localhost:5173**.
 
 ---
 
-## 📜 License
+## License
 
 This project is for **learning and portfolio purposes**.
 Movie data is provided by [TMDB](https://www.themoviedb.org/) — Movix is not
